@@ -29,7 +29,7 @@ class NavComponent extends ComponentAbstract implements ComponentInterface
 
             'Tutos' => TutorialListPage::FILENAME,
 
-            'Articles' => ProjectArticlesPage::FILENAME,
+            'Publications' => ProjectArticlesPage::FILENAME,
             'Librairies & co' => ResourcesPage::FILENAME,
             'A propos' => AboutPage::FILENAME,
             //'Twitter' => 'https://twitter.com/dupot_org',

@@ -24,7 +24,7 @@ class ProjectArticlesPage extends PageAbstract implements PageInterface
             [
                 'nav' => new NavComponent($this->getFilename()),
                 'contentList' => [
-                    new PageHeaderComponent('Articles', 'Mes articles publiés dans GNU/Linux Magazine, Linux Pratique et Hackable, avec le lien vers chaque article et le code source quand il existe.', 'GNU/Linux Magazine · Linux Pratique · Hackable'),
+                    new PageHeaderComponent('Publications', 'Mes articles publiés dans GNU/Linux Magazine, Linux Pratique et Hackable, avec le lien vers chaque article et le code source quand il existe.', 'GNU/Linux Magazine · Linux Pratique · Hackable'),
                     new ProjectArticleListComponent()
                 ]
             ]
