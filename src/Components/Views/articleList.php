@@ -15,7 +15,7 @@ use MyWebsite\Apis\TextApi;
     </div>
     <div class="article-stat">
         <span class="article-stat-value"><?php echo $this->paramList['firstYear'] ?>–<?php echo $this->paramList['lastYear'] ?></span>
-        <span class="article-stat-label">dans GNU/Linux Magazine</span>
+        <span class="article-stat-label">dans GNU/Linux Magazine, Linux Pratique et Hackable</span>
     </div>
 </div>
 
@@ -29,9 +29,22 @@ use MyWebsite\Apis\TextApi;
                 <?php foreach ($articleList as $article) : ?>
 
                     <article class="card article-card">
-                        <div class="article-issue<?php echo $article->special ? ' is-special' : '' ?>" title="<?php echo $article->magazine ?><?php echo $article->special ? ' hors-série' : '' ?> n°<?php echo implode(', ', $article->issues) ?>">
-                            <span class="article-issue-label"><?php echo $article->special ? 'HS' : 'N°' ?></span>
-                            <span class="article-issue-number"><?php echo $article->issues[0] ?></span>
+                        <?php
+                        $magazineCover = [
+                            'GNU/Linux Magazine' => ['class' => 'is-glmf', 'top' => 'GNU/Linux', 'name' => 'Magazine'],
+                            'Linux Pratique' => ['class' => 'is-lp', 'top' => 'Linux', 'name' => 'Pratique'],
+                            'Hackable' => ['class' => 'is-hk', 'top' => '', 'name' => 'Hackable'],
+                        ][$article->magazine] ?? ['class' => '', 'top' => '', 'name' => $article->magazine];
+                        ?>
+                        <div class="article-issue <?php echo $magazineCover['class'] ?>" title="<?php echo $article->magazine ?><?php echo $article->special ? ' hors-série' : '' ?> n°<?php echo implode(', ', $article->issues) ?>">
+                            <span class="article-issue-masthead">
+                                <?php if ($magazineCover['top']) : ?><span class="article-issue-top"><?php echo $magazineCover['top'] ?></span><?php endif; ?>
+                                <span class="article-issue-name"><?php echo $magazineCover['name'] ?></span>
+                            </span>
+                            <span class="article-issue-body">
+                                <span class="article-issue-label"><?php echo $article->special ? 'Hors-série' : 'N°' ?></span>
+                                <span class="article-issue-number"><?php echo $article->issues[0] ?></span>
+                            </span>
                             <?php if (count($article->issues) > 1) : ?>
                                 <span class="article-issue-more">+<?php echo count($article->issues) - 1 ?></span>
                             <?php endif; ?>
@@ -52,8 +65,11 @@ use MyWebsite\Apis\TextApi;
                         </div>
 
                         <div class="article-repos">
+                            <?php if (!empty($article->link)) : ?>
+                                <a class="btn btn-ghost btn-repo" href="<?php echo $article->link ?>" target="_blank" rel="noopener"><?php echo IconApi::render('book') ?>Lire l'article<?php if (!empty($article->free)) : ?><span class="article-free">Gratuit</span><?php endif; ?></a>
+                            <?php endif; ?>
                             <?php foreach ($article->repos as $repoLoop) : ?>
-                                <a class="btn btn-ghost btn-repo" href="<?php echo $repoLoop->url ?>" target="_blank"><?php echo IconApi::render('github') ?><?php echo $repoLoop->label ?? 'Code source' ?></a>
+                                <a class="btn btn-ghost btn-repo" href="<?php echo $repoLoop->url ?>" target="_blank"><?php echo IconApi::render('github', 'icon icon-fill') ?><?php echo $repoLoop->label ?? 'Code source' ?></a>
                             <?php endforeach; ?>
                         </div>
                     </article>
