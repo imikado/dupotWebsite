@@ -9,8 +9,19 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/theme.css?v=20261128144442">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    // appliqué avant le rendu pour éviter un flash du mauvais thème
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/theme.css?v=20261129131244">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG5R211FM"></script>
@@ -53,13 +64,18 @@
                 </li>
                                                     </ul>
 
+        <div class="nav-actions">
         <div class="nav-social">
                                                                                                                                                                                                                         <a class="nav-icon" title="Github" target="_blank" href="https://github.com/imikado"><img src="css/images/GitHub-Mark-Light-32px.png?v=20260104" alt="Github"></a>
                                                                 <a class="nav-icon" title="Itchio" target="_blank" href="https://dupot-org.itch.io/"><img src="css/images/itchio-textless-white.png?v=20260913" alt="Itchio"></a>
                                     </div>
 
+        <button type="button" class="nav-icon theme-toggle" aria-label="Basculer le thème clair / sombre" title="Thème clair / sombre">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>        </button>
+
         <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>        </button>
+        </div>
     </div>
 
     <div class="nav-mobile">
@@ -95,86 +111,48 @@
   <div class="main">
     <div class="container">
 
-      <div class="hero">
-    <div class="hero-text">
-        <span class="eyebrow">libre · gratuit · fait main</span>
-        <h1>Création de jeux vidéo
-            & applications opensource</h1>
-        <p>Développeur passionné, je crée des jeux, des logiciels pour Linux et des librairies pour développeurs, partagés gratuitement avec leur code source.</p>
-        <div class="hero-actions">
-            <a class="btn btn-primary" href="games.html">Découvrir les jeux<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-            <a class="btn btn-ghost" href="desktop.html">Voir les logiciels</a>
-        </div>
-        <dl class="hero-stats">
-            <div>
-                <dt>5</dt>
-                <dd>jeux</dd>
-            </div>
-            <div>
-                <dt>5</dt>
-                <dd>logiciels</dd>
-            </div>
-            <div>
-                <dt>3</dt>
-                <dd>librairies</dd>
-            </div>
-            <div>
-                <dt>100&nbsp;%</dt>
-                <dd>open source</dd>
-            </div>
-        </dl>
+      <section class="home-intro">
+    <div class="home-intro-text">
+        <p class="home-hello">
+            <img src="images/pixel/avatar-pixel.png?v=20261129" alt="" width="40" height="40">
+            <span>Salut, je m'appelle michael alias <a href="about.html">Mika</a>.</span>
+        </p>
+        <h1>Je fais des jeux en pixel art et des logiciels libres pour Linux.</h1>
+        <p class="home-lead">
+            Autodidacte, je code depuis le début des années 2000, sur mon temps perso.
+            Ici, vous trouverez <a href="games.html">mes jeux</a>,
+            <a href="desktop.html">mes logiciels</a>,
+            <a href="resources.html">mes librairies</a>
+            et <a href="project_article.html">mes articles</a> pour GNU/Linux Magazine et Linux Pratique.
+            Tout est gratuit, et le code source est sur <a href="https://github.com/imikado" target="_blank">GitHub</a>.
+        </p>
     </div>
 
-            <div class="hero-showcase">
-                            <a href="app_littleEscape.html"><img src="images/thumbnails/games/littleEscape.jpg?v=20261108" alt="Little Escape"></a>
-                            <a href="app_typeToFight.html"><img src="images/thumbnails/games/typeToFight.jpg?v=20261010" alt="Type to Fight"></a>
-                            <a href="app_saveTheSheep.html"><img src="images/thumbnails/games/saveTheSheep.png?v=20261113" alt="Save the sheep"></a>
-                    </div>
-    </div>
+            <a class="home-featured" href="app_typeToFight.html">
+            <img src="images/thumbnails/games/typeToFight.jpg?v=20261010" alt="Capture d'écran de Type to Fight">
+            <span class="home-featured-caption">
+                <span class="home-featured-label">Dernier jeu</span>
+                <strong>Type to Fight</strong>
+            </span>
+        </a>
+    </section>
 
-<div class="grid grid-3 activity-grid">
-    <a class="activity-card is-games" href="games.html">
-        <span class="activity-index">01 — jeux</span>
-        <h3>Jeux vidéo</h3>
-        <p>Aventure, réflexion, arcade&nbsp;: jouables sur Linux et dans le navigateur.</p>
-        <span class="activity-more">5 jeux<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-    </a>
-    <a class="activity-card is-apps" href="desktop.html">
-        <span class="activity-index">02 — logiciels</span>
-        <h3>Logiciels Linux</h3>
-        <p>Des applications natives pour simplifier le quotidien, publiées sur Flathub.</p>
-        <span class="activity-more">5 applications<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-    </a>
-    <a class="activity-card is-libs" href="resources.html">
-        <span class="activity-index">03 — librairies</span>
-        <h3>Librairies &amp; outils</h3>
-        <p>Frameworks PHP et plugins pour les développeurs et les graphistes.</p>
-        <span class="activity-more">3 projets<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-    </a>
+<div class="home-scene" aria-hidden="true">
+    <div class="px-chase">
+        <span class="home-gordon">
+            <span class="px-sprite" style="--img: url(/images/pixel/gordon-walk-shoot.png?v=20261129); --w: 31; --h: 31; --n: 22; --s: 3; --ms: 100ms"></span>            <span class="home-bullet"></span>
+        </span>
+        <span class="home-trex"><span class="px-sprite" style="--img: url(/images/pixel/trex-walk-hit.png?v=20261129); --w: 55; --h: 36; --n: 22; --s: 3; --ms: 100ms"></span></span>
+        <span class="px-sprite" style="--img: url(/images/pixel/sheep-walk.png?v=20261129); --w: 27; --h: 15; --n: 2; --s: 3; --ms: 160ms"></span>    </div>
+    <div class="px-ground"></div>
 </div><div class="section-title-row">
-    <h2>Derniers Jeux</h2>
+    <h2>Derniers jeux</h2>
 
             <a href="games.html">Voir tous les jeux <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
     
     </div>
 <div class="grid grid-3">
 
-    
-                    <a class="card card-link" href="app_littleEscape.html">
-                                <div class="card-image card-image-thumbnail">
-                    <img src="images/thumbnails/games/littleEscape.jpg?v=20261108" alt="Little Escape" loading="lazy">
-                                                    </div>
-                <div class="card-body">
-                    <h3 class="card-title">Little Escape</h3>
-                    <p>Enfermé dans un petit appartement&nbsp;: fouillez chaque pièce, trouvez les indices, les clés et les codes pour ouvrir la porte de sortie.</p>
-                                            <div class="card-platforms">
-                                                                                        <span class="platform-pill platform-linux"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>GNU/Linux</span>
-                                                                                        <span class="platform-pill platform-online"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"/><line x1="7" y1="10.5" x2="7" y2="14.5"/><line x1="5" y1="12.5" x2="9" y2="12.5"/><circle cx="16" cy="10.5" r="1"/><circle cx="18.5" cy="13" r="1"/></svg>Jouer en ligne</span>
-                                                    </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
-            </a>
-        
     
                     <a class="card card-link" href="app_typeToFight.html">
                                 <div class="card-image card-image-thumbnail">
@@ -184,11 +162,10 @@
                     <h3 class="card-title">Type to Fight</h3>
                     <p>Apprenez la dactylographie en combattant&nbsp;: touche par touche en mode Entraînement, puis des mots entiers en mode Arcade pour frapper les ennemis.</p>
                                             <div class="card-platforms">
-                                                                                        <span class="platform-pill platform-linux"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>GNU/Linux</span>
-                                                                                        <span class="platform-pill platform-online"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"/><line x1="7" y1="10.5" x2="7" y2="14.5"/><line x1="5" y1="12.5" x2="9" y2="12.5"/><circle cx="16" cy="10.5" r="1"/><circle cx="18.5" cy="13" r="1"/></svg>Jouer en ligne</span>
+                                                                                        <span class="platform-pill platform-linux">Linux</span>
+                                                                                        <span class="platform-pill platform-online">Navigateur</span>
                                                     </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     
@@ -202,11 +179,10 @@
                     <p>Nouveau : jouez à deux sur le même écran ! Le mouton avance sans se soucier du danger : seul ou en coop, dégagez sa route, écartez les monstres et guidez-le sain et sauf jusqu'au bout de chaque niveau.</p>
                                             <div class="card-platforms">
                                                                                                 <span class="tag-pill">Coop 2 joueurs</span>
-                                                                                                                        <span class="platform-pill platform-linux"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>GNU/Linux</span>
-                                                                                        <span class="platform-pill platform-online"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"/><line x1="7" y1="10.5" x2="7" y2="14.5"/><line x1="5" y1="12.5" x2="9" y2="12.5"/><circle cx="16" cy="10.5" r="1"/><circle cx="18.5" cy="13" r="1"/></svg>Jouer en ligne</span>
+                                                                                                                        <span class="platform-pill platform-linux">Linux</span>
+                                                                                        <span class="platform-pill platform-online">Navigateur</span>
                                                     </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     
@@ -220,11 +196,10 @@
                     <p>Nouveau&nbsp;: un mini boss garde la porte de chaque niveau&nbsp;! Épée en main, enchaînez les combos et battez les bons ennemis pour éteindre les barrières électriques. Seul ou à deux sur le même écran, choisissez vos cibles pour avancer&nbsp;!</p>
                                             <div class="card-platforms">
                                                                                                 <span class="tag-pill">Coop 2 joueurs</span>
-                                                                                                                        <span class="platform-pill platform-linux"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>GNU/Linux</span>
-                                                                                        <span class="platform-pill platform-online"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"/><line x1="7" y1="10.5" x2="7" y2="14.5"/><line x1="5" y1="12.5" x2="9" y2="12.5"/><circle cx="16" cy="10.5" r="1"/><circle cx="18.5" cy="13" r="1"/></svg>Jouer en ligne</span>
+                                                                                                                        <span class="platform-pill platform-linux">Linux</span>
+                                                                                        <span class="platform-pill platform-online">Navigateur</span>
                                                     </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     
@@ -236,11 +211,25 @@
                     <h3 class="card-title">Little Adventure</h3>
                     <p>Le puits du village est en panne ! Explorez la région avec Gordon, bravez ses dangers et retrouvez les pièces pour le réparer.</p>
                                             <div class="card-platforms">
-                                                                                        <span class="platform-pill platform-linux"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>GNU/Linux</span>
-                                                                                        <span class="platform-pill platform-online"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"/><line x1="7" y1="10.5" x2="7" y2="14.5"/><line x1="5" y1="12.5" x2="9" y2="12.5"/><circle cx="16" cy="10.5" r="1"/><circle cx="18.5" cy="13" r="1"/></svg>Jouer en ligne</span>
+                                                                                        <span class="platform-pill platform-linux">Linux</span>
+                                                                                        <span class="platform-pill platform-online">Navigateur</span>
                                                     </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
+            </a>
+        
+    
+                    <a class="card card-link" href="app_littleEscape.html">
+                                <div class="card-image card-image-thumbnail">
+                    <img src="images/thumbnails/games/littleEscape.jpg?v=20261108" alt="Little Escape" loading="lazy">
+                                                    </div>
+                <div class="card-body">
+                    <h3 class="card-title">Little Escape</h3>
+                    <p>Enfermé dans un petit appartement&nbsp;: fouillez chaque pièce, trouvez les indices, les clés et les codes pour ouvrir la porte de sortie.</p>
+                                            <div class="card-platforms">
+                                                                                        <span class="platform-pill platform-linux">Linux</span>
+                                                                                        <span class="platform-pill platform-online">Navigateur</span>
+                                                    </div>
+                                    </div>
             </a>
         
     </div>
@@ -260,8 +249,7 @@
                 <div class="card-body">
                     <h3 class="card-title">Dupot Dev Tools</h3>
                     <p>Le couteau suisse du développeur&nbsp;: 16 outils (JSON, SQL, JWT, regex, hash, diff, cron…) réunis dans une application native, rapide et 100 % locale.</p>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     
@@ -273,10 +261,9 @@
                     <h3 class="card-title">Easy Flatpak</h3>
                     <p>La logithèque Flatpak simple et efficace : trouvez, installez et configurez vos applications Linux en quelques clics.</p>
                                             <div class="card-platforms">
-                                                                                        <span class="platform-pill platform-linux"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>GNU/Linux</span>
+                                                                                        <span class="platform-pill platform-linux">Linux</span>
                                                                                 </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     
@@ -287,8 +274,7 @@
                 <div class="card-body">
                     <h3 class="card-title">Dupot File browser</h3>
                     <p>Un gestionnaire de fichiers Linux simple et léger : navigation en colonnes, onglets, corbeille, archives, couleurs et plusieurs modes d'affichage.</p>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     </div>
@@ -312,8 +298,7 @@
                                                                                                 <span class="tag-pill">PHP</span>
                                                                     <span class="tag-pill">Composer</span>
                                                                                                                                             </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     
@@ -328,8 +313,7 @@
                                                                                                 <span class="tag-pill">PHP</span>
                                                                     <span class="tag-pill">Composer</span>
                                                                                                                                             </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     
@@ -344,8 +328,7 @@
                                                                                                 <span class="tag-pill">Python</span>
                                                                     <span class="tag-pill">Plugin Krita</span>
                                                                                                                                             </div>
-                                        <span class="card-more">En savoir plus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                </div>
+                                    </div>
             </a>
         
     </div>
@@ -357,7 +340,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a href="index.html" class="brand"><span class="brand-mark">d</span>uPot.org</a>
-        <p>Jeux &amp; applications opensource, développés avec passion et partagés librement.</p>
+        <p>Jeux et logiciels libres de Michael Bertocchi, faits sur son temps perso depuis les années 2000.</p>
       </div>
 
       <nav class="footer-links" aria-label="Pied de page">
@@ -373,6 +356,7 @@
     <div class="container footer-bottom">&copy; 2026 dupot.org &mdash; site généré avec <a href="https://github.com/imikado/dupotStaticGenerationFramework" target="_blank">dupot/static-generation-framework</a></div>
   </footer>
 
+  <script src="js/theme.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/gallery.js"></script>
   <script src="js/copy.js"></script>

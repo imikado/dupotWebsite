@@ -26,7 +26,7 @@ class GamesPage extends PageAbstract implements PageInterface
             [
                 'nav' => new NavComponent($this->getFilename()),
                 'contentList' => [
-                    new PageHeaderComponent('Jeux', 'Des jeux d\'action et d\'aventure en pixel art, gratuits et open source, à jouer sur Linux et sur itch.io.', 'Pixel art · Open source'),
+                    new PageHeaderComponent('Jeux', 'Mes jeux en pixel art, faits avec Godot. Ils se jouent dans le navigateur sur itch.io ou s\'installent sous Linux, et le code est sur GitHub.'),
                     new GameListComponent()
                 ]
             ]

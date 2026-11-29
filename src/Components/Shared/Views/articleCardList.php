@@ -11,7 +11,6 @@ use MyWebsite\Pages\TutorialPage;
 
         <a class="card card-link tutorial-card" href="<?php echo TutorialPage::getFilenameById($content->id) ?>">
             <div class="tutorial-card-head">
-                <span class="tutorial-card-icon"><?php echo IconApi::render('book') ?></span>
                 <span class="tutorial-meta">
                     <?php echo IconApi::render('clock') ?><?php echo $content->readingTime ?> min
                     <span class="tutorial-meta-sep">·</span>
@@ -28,7 +27,6 @@ use MyWebsite\Pages\TutorialPage;
                         <?php endforeach; ?>
                     </div>
                 <?php endif; ?>
-                <span class="card-more">Lire le tuto <?php echo IconApi::render('arrow-right') ?></span>
             </div>
         </a>
 

@@ -25,7 +25,7 @@ class ResourcesPage extends PageAbstract implements PageInterface
             [
                 'nav' => new NavComponent($this->getFilename()),
                 'contentList' => [
-                    new PageHeaderComponent('Librairies & co', 'Des frameworks PHP légers et des plugins pour accélérer vos projets web et vos créations de jeux. Libres, documentés et prêts à l\'emploi.', 'Pour les développeurs · Open source'),
+                    new PageHeaderComponent('Librairies & co', 'Les frameworks PHP et les plugins que j\'ai écrits pour mes propres projets, web ou jeux, et que je partage.'),
                     new ResourcesListComponent()
                 ]
             ]

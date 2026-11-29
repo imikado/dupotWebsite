@@ -39,14 +39,13 @@ $gridClass = ($cardCount % 3 !== 0 && $cardCount % 2 === 0) ? 'grid-2' : 'grid-3
                                 <?php endforeach; ?>
                             <?php endif; ?>
                             <?php if (isset($content->flathub) || isset($content->snapcraft)) : ?>
-                                <span class="platform-pill platform-linux"><?php echo IconApi::render('download') ?>GNU/Linux</span>
+                                <span class="platform-pill platform-linux">Linux</span>
                             <?php endif; ?>
                             <?php if (isset($content->itchio)) : ?>
-                                <span class="platform-pill platform-online"><?php echo IconApi::render('gamepad') ?>Jouer en ligne</span>
+                                <span class="platform-pill platform-online">Navigateur</span>
                             <?php endif; ?>
                         </div>
                     <?php endif; ?>
-                    <span class="card-more">En savoir plus <?php echo IconApi::render('arrow-right') ?></span>
                 </div>
             </a>
         <?php else : ?>

@@ -27,7 +27,7 @@ class AppsDestkopPage extends PageAbstract implements PageInterface
             [
                 'nav' => new NavComponent($this->getFilename()),
                 'contentList' => [
-                    new PageHeaderComponent('Logiciels', 'Des applications libres pour GNU/Linux, pensées pour simplifier votre quotidien d\'utilisateur comme de développeur.', 'GNU/Linux · Open source'),
+                    new PageHeaderComponent('Logiciels', 'Des applications libres pour GNU/Linux, nées d\'un besoin perso, en tant qu\'utilisateur ou développeur.'),
                     new SectionTitleComponent('Pour toutes les distributions', null, null, 'Des applications à installer sur n\'importe quelle distribution GNU/Linux.'),
                     new AppDesktopListComponent(),
                     new SectionTitleComponent('Pour GLF OS', null, null, 'Des outils propres à <a href="https://github.com/Gaming-Linux-FR/GLF-OS" target="_blank">GLF OS</a>, la distribution GNU/Linux basée sur NixOS, et livrés avec elle.'),

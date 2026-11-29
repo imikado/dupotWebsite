@@ -9,8 +9,19 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/theme.css?v=20261128144442">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    // appliqué avant le rendu pour éviter un flash du mauvais thème
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/theme.css?v=20261129131244">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG5R211FM"></script>
@@ -53,13 +64,18 @@
                 </li>
                                                     </ul>
 
+        <div class="nav-actions">
         <div class="nav-social">
                                                                                                                                                                                                                         <a class="nav-icon" title="Github" target="_blank" href="https://github.com/imikado"><img src="css/images/GitHub-Mark-Light-32px.png?v=20260104" alt="Github"></a>
                                                                 <a class="nav-icon" title="Itchio" target="_blank" href="https://dupot-org.itch.io/"><img src="css/images/itchio-textless-white.png?v=20260913" alt="Itchio"></a>
                                     </div>
 
+        <button type="button" class="nav-icon theme-toggle" aria-label="Basculer le thème clair / sombre" title="Thème clair / sombre">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>        </button>
+
         <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>        </button>
+        </div>
     </div>
 
     <div class="nav-mobile">
@@ -177,7 +193,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a href="index.html" class="brand"><span class="brand-mark">d</span>uPot.org</a>
-        <p>Jeux &amp; applications opensource, développés avec passion et partagés librement.</p>
+        <p>Jeux et logiciels libres de Michael Bertocchi, faits sur son temps perso depuis les années 2000.</p>
       </div>
 
       <nav class="footer-links" aria-label="Pied de page">
@@ -193,6 +209,7 @@
     <div class="container footer-bottom">&copy; 2026 dupot.org &mdash; site généré avec <a href="https://github.com/imikado/dupotStaticGenerationFramework" target="_blank">dupot/static-generation-framework</a></div>
   </footer>
 
+  <script src="js/theme.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/gallery.js"></script>
   <script src="js/copy.js"></script>

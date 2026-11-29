@@ -26,7 +26,7 @@ class TutorialListPage extends PageAbstract implements PageInterface
             [
                 'nav' => new NavComponent($this->getFilename()),
                 'contentList' => [
-                    new PageHeaderComponent('Tutos', 'Des guides pas à pas pour publier et distribuer vos applications Linux.', 'Guides'),
+                    new PageHeaderComponent('Tutos', 'Des guides pas à pas pour publier et distribuer vos applications Linux.'),
                     new TutorialListComponent()
                 ]
             ]

@@ -28,7 +28,7 @@ class HomePage extends PageAbstract implements PageInterface
                 'nav' => new NavComponent($this->getFilename()),
                 'contentList' => [
                     new HomeBannerComponent(),
-                    new SectionTitleComponent('Derniers Jeux', 'Voir tous les jeux', GamesPage::FILENAME),
+                    new SectionTitleComponent('Derniers jeux', 'Voir tous les jeux', GamesPage::FILENAME),
                     new GameListComponent(),
                     new SectionTitleComponent('Dernières applications', 'Voir toutes les applications', AppsDestkopPage::FILENAME),
                     new AppDesktopListComponent(),

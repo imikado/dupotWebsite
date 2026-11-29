@@ -25,6 +25,7 @@ $socialIcons = [
             <?php endforeach; ?>
         </ul>
 
+        <div class="nav-actions">
         <div class="nav-social">
             <?php foreach ($linkList as $label => $link) : ?>
                 <?php if (isset($socialIcons[$label])) : ?>
@@ -33,9 +34,15 @@ $socialIcons = [
             <?php endforeach; ?>
         </div>
 
+        <button type="button" class="nav-icon theme-toggle" aria-label="Basculer le thème clair / sombre" title="Thème clair / sombre">
+            <?php echo IconApi::render('moon', 'icon icon-moon') ?>
+            <?php echo IconApi::render('sun', 'icon icon-sun') ?>
+        </button>
+
         <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">
             <?php echo IconApi::render('menu') ?>
         </button>
+        </div>
     </div>
 
     <div class="nav-mobile">

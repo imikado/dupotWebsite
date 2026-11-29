@@ -5,7 +5,7 @@ namespace MyWebsite\Components;
 use Dupot\StaticGenerationFramework\Component\ComponentAbstract;
 use Dupot\StaticGenerationFramework\Component\ComponentInterface;
 
-// regroupe les sections de liens (sites, participations...) en colonnes côte à côte
+// regroupe les listes de liens (sites, participations...) dans une même section
 class AboutLinkSectionsComponent extends ComponentAbstract implements ComponentInterface
 {
     protected $componentList;
@@ -22,6 +22,6 @@ class AboutLinkSectionsComponent extends ComponentAbstract implements ComponentI
             $html .= $componentLoop->render();
         }
 
-        return '<div class="about-link-sections">' . $html . '</div>';
+        return '<section class="about-row"><h2>Ailleurs</h2><div class="about-links">' . $html . '</div></section>';
     }
 }

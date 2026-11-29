@@ -9,7 +9,18 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    // appliqué avant le rendu pour éviter un flash du mauvais thème
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
   <link rel="stylesheet" href="css/theme.css?v=<?php echo date('YmdHis') ?>">
 
   <!-- Google tag (gtag.js) -->
@@ -44,7 +55,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a href="index.html" class="brand"><span class="brand-mark">d</span>uPot.org</a>
-        <p>Jeux &amp; applications opensource, développés avec passion et partagés librement.</p>
+        <p>Jeux et logiciels libres de Michael Bertocchi, faits sur son temps perso depuis les années 2000.</p>
       </div>
 
       <nav class="footer-links" aria-label="Pied de page">
@@ -60,6 +71,7 @@
     <div class="container footer-bottom">&copy; <?php echo date('Y') ?> dupot.org &mdash; site généré avec <a href="https://github.com/imikado/dupotStaticGenerationFramework" target="_blank">dupot/static-generation-framework</a></div>
   </footer>
 
+  <script src="js/theme.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/gallery.js"></script>
   <script src="js/copy.js"></script>
