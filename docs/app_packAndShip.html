@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dupot.org: Arr&ecirc;ter de tourner autour...</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    // appliqué avant le rendu pour éviter un flash du mauvais thème
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/theme.css?v=20261129202832">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG5R211FM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZVG5R211FM');
+  </script>
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+        <a href="index.html" class="brand"><span class="brand-mark">d</span>uPot.org</a>
+
+        <ul class="nav-links">
+                                            <li class="active">
+                    <a  href="games.html">Jeux</a>
+                </li>
+                                            <li >
+                    <a  href="desktop.html">Logiciels</a>
+                </li>
+                                            <li >
+                    <a  href="tutorials.html">Tutos</a>
+                </li>
+                                            <li >
+                    <a  href="project_article.html">Publications</a>
+                </li>
+                                            <li >
+                    <a  href="resources.html">Librairies & co</a>
+                </li>
+                                            <li >
+                    <a  href="about.html">A propos</a>
+                </li>
+                                                    </ul>
+
+        <div class="nav-actions">
+        <div class="nav-social">
+                                                                                                                                                                                                                        <a class="nav-icon" title="Github" target="_blank" href="https://github.com/imikado"><img src="css/images/GitHub-Mark-Light-32px.png?v=20260104" alt="Github"></a>
+                                                                <a class="nav-icon" title="Itchio" target="_blank" href="https://dupot-org.itch.io/"><img src="css/images/itchio-textless-white.png?v=20260913" alt="Itchio"></a>
+                                    </div>
+
+        <button type="button" class="nav-icon theme-toggle" aria-label="Basculer le thème clair / sombre" title="Thème clair / sombre">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>        </button>
+
+        <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>        </button>
+        </div>
+    </div>
+
+    <div class="nav-mobile">
+        <ul>
+                            <li class="active">
+                    <a  href="games.html">Jeux</a>
+                </li>
+                            <li >
+                    <a  href="desktop.html">Logiciels</a>
+                </li>
+                            <li >
+                    <a  href="tutorials.html">Tutos</a>
+                </li>
+                            <li >
+                    <a  href="project_article.html">Publications</a>
+                </li>
+                            <li >
+                    <a  href="resources.html">Librairies & co</a>
+                </li>
+                            <li >
+                    <a  href="about.html">A propos</a>
+                </li>
+                            <li >
+                    <a  href="https://github.com/imikado">Github</a>
+                </li>
+                            <li >
+                    <a target="_blank" href="https://dupot-org.itch.io/">Itchio</a>
+                </li>
+                    </ul>
+    </div>
+</nav>
+
+  <div class="main">
+    <div class="container">
+
+      <a class="back-link" href="games.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>Jeux</a>
+
+<div class="project-hero">
+    <img class="project-icon" src="images/mobile_packAndShip_icon.png?v=20261129" alt="Pack & Ship">
+
+    <div class="project-hero-text">
+        <span class="chip">Jeu</span>
+                    <span class="status-badge">En développement</span>
+                        <h1>Pack & Ship</h1>
+        <p class="project-lead">Gordon fait l'équipe de nuit à l'entrepôt&nbsp;: attrapez les produits sur les étagères, foncez et lancez-les dans les cartons du tapis roulant avant la fin de leur chrono&nbsp;!</p>
+
+        <div class="project-actions">
+                            <a class="btn btn-primary" href="https://dupot-org.itch.io/pack-ship" target="_blank"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"/><line x1="7" y1="10.5" x2="7" y2="14.5"/><line x1="5" y1="12.5" x2="9" y2="12.5"/><circle cx="16" cy="10.5" r="1"/><circle cx="18.5" cy="13" r="1"/></svg>Jouer en ligne</a>
+                                                                                        <a class="btn btn-ghost" href="https://github.com/imikado/dupotPackAndShip" target="_blank"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 8 4 12 9 16"/><polyline points="15 8 20 12 15 16"/></svg>Code source</a>
+                    </div>
+    </div>
+</div>
+
+    <div class="card content-card">
+        <div class="project-body">
+            
+<figure class="project-media">
+<img src="/images/promo/games/packAndShip/pack_and_ship.gif?v=20261129" alt="Gordon prend des produits sur les étagères, fonce à travers l'entrepôt et les lance dans les cartons qui attendent sur le tapis roulant" />
+</figure>
+<p><strong>Nouveau jeu en cours de développement !</strong> Une première version est déjà jouable dans le navigateur sur itch.io.</p>
+<p>Gordon le loup fait l'équipe de nuit à l'entrepôt. Chaque carton qui arrive sur le tapis roulant réclame ses produits : prenez-les sur les étagères et remplissez le carton avant la fin de son chrono. Un carton raté, c'est un cœur en moins. Trois cœurs perdus, et la nuit est finie !</p>
+<h3>Le jeu</h3>
+<ul>
+<li><strong>Courez, foncez, lancez</strong> : un produit à la fois, un sprint pour traverser l'entrepôt, ou maintenez le bouton pour lancer le produit directement dans le carton</li>
+<li><strong>Des étagères vite vides</strong> : 2 produits en bas, 1 en haut, il faut courir d'une rangée à l'autre ; quand un produit manque, le T-Rex apporte de nouvelles caisses</li>
+<li>Le <strong>Canon Rex</strong> de Save the Sheep tire chaque nouveau carton sur le tapis roulant</li>
+<li><strong>6 niveaux</strong> de plus en plus rapides : plus de produits par commande, moins de temps, et un 4ᵉ produit (le casque audio) avec son étagère</li>
+<li><strong>Combos et express</strong> : enchaînez les envois pour des points x2, x3, x4, et bouclez un carton en deux fois moins de temps pour un bonus <strong>EXPRESS</strong></li>
+<li><strong>Cartons spéciaux</strong> : doré (rapide, points x3), fragile (on ne lance rien dedans !), géant (les 4 produits)</li>
+<li><strong>Bonus</strong> : le T-Rex pousse son chariot dans les allées et dépose du café (vitesse) ou une horloge (chronos gelés), et parfois un cœur</li>
+<li><strong>Les imprévus de l'entrepôt</strong> : un mouton somnolent qui fait la sieste dans les allées (contournez-le !) et laisse des flaques glissantes, des étagères cassées, des heures de pointe et des doubles livraisons surprises</li>
+<li><strong>Vos touches, à votre façon</strong> : clavier (AZERTY / QWERTY) ou manette, chaque touche est modifiable et se teste avant de jouer</li>
+<li>Meilleurs scores, 3 niveaux de difficulté, en français et en anglais</li>
+</ul>
+<p>Pack &amp; Ship est le remake de <em>Logistique en Folie</em>, un de mes anciens jeux Android, avec Gordon de Save the Sheep dans le rôle du magasinier.</p>
+<h3>Screenshots</h3>
+<p><img src="/images/screenshots/games/packAndShip/game.png?v=20261129" alt="Gordon remplit les commandes du tapis roulant" />
+<img src="/images/screenshots/games/packAndShip/throw.png?v=20261129" alt="Gordon lance un produit dans un carton" />
+<img src="/images/screenshots/games/packAndShip/combo.png?v=20261129" alt="Combo et bonus express" />
+<img src="/images/screenshots/games/packAndShip/trex.png?v=20261129" alt="Le T-Rex pousse son chariot de café dans une allée" />
+<img src="/images/screenshots/games/packAndShip/sheep.png?v=20261129" alt="Un mouton fait la sieste au milieu du passage" />
+<img src="/images/screenshots/games/packAndShip/restock.png?v=20261129" alt="Le T-Rex réapprovisionne les étagères" />
+<img src="/images/screenshots/games/packAndShip/level_up.png?v=20261129" alt="Un imprévu s&#039;annonce : le mouton somnolent" />
+<img src="/images/screenshots/games/packAndShip/late_game.png?v=20261129" alt="Plus loin dans la partie, avec le casque audio" />
+<img src="/images/screenshots/games/packAndShip/menu.png?v=20261129" alt="Menu principal" />
+<img src="/images/screenshots/games/packAndShip/controls.png?v=20261129" alt="Écran des touches et sa zone de test" /></p>        </div>
+    </div>
+
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">d</span>uPot.org</a>
+        <p>Jeux et logiciels libres de Michael Bertocchi, faits sur son temps perso depuis les années 2000.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Pied de page">
+        <a href="games.html">Jeux</a>
+        <a href="desktop.html">Logiciels</a>
+        <a href="resources.html">Librairies</a>
+        <a href="tutorials.html">Tutos</a>
+        <a href="about.html">A propos</a>
+        <a href="https://github.com/imikado" target="_blank">GitHub</a>
+        <a href="https://dupot-org.itch.io/" target="_blank">itch.io</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">&copy; 2026 dupot.org &mdash; site généré avec <a href="https://github.com/imikado/dupotStaticGenerationFramework" target="_blank">dupot/static-generation-framework</a></div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/copy.js"></script>
+  <script src="js/fx.js"></script>
+
+</body>
+
+</html>
