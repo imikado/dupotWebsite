@@ -24,7 +24,7 @@ $sprite = function (string $name, int $scale) use ($spriteList) {
     <div class="home-intro-text">
         <p class="home-hello">
             <img src="images/pixel/avatar-pixel.png" alt="" width="40" height="40">
-            <span>Salut, je m'appelle michael alias <a href="<?php echo $aboutPage ?>">Mika</a>.</span>
+            <span>J'me présente, je m'appelle Michaël, alias <a href="<?php echo $aboutPage ?>">Mika</a>.</span>
         </p>
         <h1>Je fais des jeux en pixel art et des logiciels libres pour Linux.</h1>
         <p class="home-lead">
