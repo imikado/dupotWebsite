@@ -3,7 +3,7 @@
 <img src="/images/promo/games/packAndShip/pack_and_ship.gif" alt="Gordon prend des produits sur les étagères, fonce à travers l'entrepôt et les lance dans les cartons qui attendent sur le tapis roulant" />
 </figure>
 
-**Nouveau jeu en cours de développement !** Une première version est déjà jouable dans le navigateur sur itch.io.
+**Nouveau jeu en cours de développement !** Une première version est déjà jouable dans le navigateur sur itch.io et disponible sur Linux via le Snap Store.
 
 Gordon le loup fait l'équipe de nuit à l'entrepôt. Chaque carton qui arrive sur le tapis roulant réclame ses produits : prenez-les sur les étagères et remplissez le carton avant la fin de son chrono. Un carton raté, c'est un cœur en moins. Trois cœurs perdus, et la nuit est finie !
 

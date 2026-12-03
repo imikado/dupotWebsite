@@ -8,6 +8,7 @@
         "body": "Gordon fait l'équipe de nuit à l'entrepôt : attrapez les produits sur les étagères, foncez et lancez-les dans les cartons du tapis roulant avant la fin de leur chrono !",
         "github": "https://github.com/imikado/dupotPackAndShip",
         "itchio": "https://dupot-org.itch.io/pack-ship",
+        "snapcraft": "https://snapcraft.io/dupot-pack-and-ship",
         "modal": {
             "src": "/data/content/packAndShip.md"
         }
