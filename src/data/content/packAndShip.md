@@ -26,7 +26,7 @@ Composez votre flotte (gros camion, petit camion, voiture, scooter électrique),
 - **Conduisez le chariot élévateur** (3 colis à la fois), portez-les à la main ou **lancez-les** dans les véhicules
 - **Groupez par quartier** : un véhicule plein qui va surtout au même endroit rapporte un bonus
 - **Des urgences** : véhicules pressés, colis express dorés, fragiles et géants
-- **Zone de tri** : dès le niveau 2, mettez jusqu'à 3 colis de côté et reprenez-les plus tard
+- **Zone de tri** : mettez jusqu'à 3 colis de côté et reprenez-les plus tard, à pied ou au volant du chariot
 - **Klaxonnez** pour faire partir un véhicule avant qu'il soit plein
 - **Retenez ce que vous avez chargé** : la mini-carte montre les adresses
 
@@ -35,11 +35,14 @@ Composez votre flotte (gros camion, petit camion, voiture, scooter électrique),
 Choisissez l'ordre des tournées, puis conduisez chaque véhicule dans les rues et livrez **90 % des colis** avant la fin du chrono. Une tournée ratée coûte un cœur.
 
 - **Garez-vous, descendez et livrez à pied**, un colis à la fois, ou **lancez le colis depuis le volant** pour gagner un pourboire
-- **GPS** : choisissez votre prochain client sur la carte, puis suivez la flèche
+- **GPS** : choisissez votre prochain client sur la carte, puis suivez la flèche ou coupez par le parc et la place
 - **Circulation et feux** : grillez 3 feux rouges avec le même véhicule et la police vous met une amende et le saisit
-- **4 façons de conduire** : le camion est lourd, le scooter est agile
+- **4 façons de conduire** : les camions sont lourds, le scooter est agile, mais au moindre choc Gordon est éjecté
+- **Nouveau, les dégâts** : chaque choc cabosse la carrosserie et vide la barre de vie du véhicule. À zéro, c'est l'épave, et les colis restants sont perdus
+- **Retour au parking** entre deux véhicules : chaque tournée terminée ajoute 20 secondes au chrono
 - **Trois villes en 3D vues du dessus**, de jour comme de nuit
 - **Renversez le mobilier urbain** pour marquer des points, mais épargnez les moutons qui traversent
+- **Bonus de temps** : livrez tous les colis et les secondes restantes sont converties en gains
 
 ### Et aussi
 
@@ -66,8 +69,11 @@ Pack & Ship est le remake de *Logistique en Folie*, un de mes anciens jeux Andro
 ![Un véhicule plein prend la route](/images/screenshots/games/packAndShip/depart.png)
 ![Stage 3 : choisissez l'ordre des tournées](/images/screenshots/games/packAndShip/order.png)
 ![Au volant dans les rues de la ville](/images/screenshots/games/packAndShip/city.png)
+![Une voiture cabossée après un choc, sa barre de vie presque vide](/images/screenshots/games/packAndShip/damage.png)
+![Un choc de trop : le véhicule est une épave](/images/screenshots/games/packAndShip/wrecked.png)
 ![Livrer en lançant le colis depuis le scooter](/images/screenshots/games/packAndShip/city_throw.png)
 ![Un colis livré au client](/images/screenshots/games/packAndShip/delivery.png)
+![Le véhicule suivant quitte le parking](/images/screenshots/games/packAndShip/next_vehicle.png)
 ![Bilan de la tournée : pourboires, bonus et prix du transport](/images/screenshots/games/packAndShip/summary3.png)
 ![Choisissez une carte d'amélioration](/images/screenshots/games/packAndShip/upgrade.png)
 ![Menu principal](/images/screenshots/games/packAndShip/menu.png)
